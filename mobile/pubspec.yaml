@@ -1,0 +1,57 @@
+name: medication_reminder
+description: A professional medication reminder mobile application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  
+  # Networking
+  dio: ^5.4.0
+  
+  # Local Storage
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  path_provider: ^2.1.1
+  shared_preferences: ^2.2.2
+  flutter_secure_storage: ^10.2.0
+  
+  # Notifications
+  flutter_local_notifications: ^20.1.0
+  timezone: ^0.10.1
+  
+  # UI
+  intl: ^0.20.2
+  table_calendar: ^3.0.9
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  
+  # Utilities
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.8.1
+  logger: ^2.0.2+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  
+  # Code Generation
+  build_runner: ^2.4.7
+  freezed: ^3.2.5
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/alarm.mp3
